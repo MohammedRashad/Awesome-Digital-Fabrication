@@ -92,7 +92,7 @@ WIP
 ### CNC Machining
 WIP
 ### Laser Cutting 
-WIP
+- [CleanDXF](https://cleandxf.com) - Browser-based PNG/JPG/SVG to DXF (R2000/R12) and G-code converter with duplicate-line removal; runs client-side.
 
 # Hardware
 
