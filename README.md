@@ -162,3 +162,7 @@ WIP
 ![CC0](https://camo.githubusercontent.com/c5160f944848828fa33126d9a697e9abe43ea98f/687474703a2f2f692e6372656174697665636f6d6d6f6e732e6f72672f702f7a65726f2f312e302f38387833312e706e67)
 
 This Project is signed under the creative commons license.
+
+
+## AI Tools
+- [MetaVision Text-to-CNC](https://github.com/adminmetavision-rgb/text-to-cnc-agent) - AI agent: text prompt → 3D model → G-code in 60s. MCP/A2A compatible, x402 micropayments.
