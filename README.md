@@ -88,7 +88,7 @@ WIP
 # Software
 
 ### 3D Printing 
-WIP
+- [STLWorkbench](https://stlworkbench.com) - Free, local browser-based pre-slicer STL toolkit (scale, orient, measure, plane-crop, manifold repair, bed-size model splitter, and 3MF/STL conversion) with zero file uploads.
 ### CNC Machining
 WIP
 ### Laser Cutting 
