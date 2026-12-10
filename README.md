@@ -89,6 +89,7 @@ WIP
 
 ### 3D Printing 
 - [STLWorkbench](https://stlworkbench.com) - Free, local browser-based pre-slicer STL toolkit (scale, orient, measure, plane-crop, manifold repair, bed-size model splitter, and 3MF/STL conversion) with zero file uploads.
+- [Helocator](https://helocator.com) - Free browser-based 3D printing tools (STL and G-code viewers, lithophane maker, STL to STEP and STEP to STL converters); files are processed locally and never uploaded.
 ### CNC Machining
 WIP
 ### Laser Cutting 
