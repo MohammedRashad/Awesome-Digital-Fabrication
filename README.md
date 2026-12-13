@@ -90,6 +90,7 @@ WIP
 ### 3D Printing 
 - [STLWorkbench](https://stlworkbench.com) - Free, local browser-based pre-slicer STL toolkit (scale, orient, measure, plane-crop, manifold repair, bed-size model splitter, and 3MF/STL conversion) with zero file uploads.
 - [Helocator](https://helocator.com) - Free browser-based 3D printing tools (STL and G-code viewers, lithophane maker, STL to STEP and STEP to STL converters); files are processed locally and never uploaded.
+- [FilamentQuote](https://filamentquote.com/batch-3d-printing-calculator) - Free FDM batch pricing calculator that uses separate slicer estimates for full and partial build plates and accounts for setup and finishing time.
 ### CNC Machining
 WIP
 ### Laser Cutting 
