@@ -94,6 +94,7 @@ WIP
 ### CNC Machining
 WIP
 ### Laser Cutting 
+- [CarveRelief PNG Checker](https://carverelief.com/tools/16-bit-depth-map-checker) - Check PNG bit depth and count distinct grayscale values locally before laser engraving.
 - [CleanDXF](https://cleandxf.com) - Browser-based PNG/JPG/SVG to DXF (R2000/R12) and G-code converter with duplicate-line removal; runs client-side.
 - [DepthCraft](https://depthcraft3d.com/) - 16 free, zero-upload browser utilities for laser cutting, 3D printing, and CNC relief preparation.
 
