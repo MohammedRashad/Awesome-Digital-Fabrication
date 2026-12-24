@@ -9,7 +9,7 @@ Please feel free to send me pull requests or email (mrashad74@gmail.com) to add 
 # Table of Contents
 
 - Books
-- Courses
+Courses
 - Papers
 - Software
 - Hardware
