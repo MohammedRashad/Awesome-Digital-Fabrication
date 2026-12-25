@@ -169,3 +169,4 @@ This Project is signed under the creative commons license.
 
 ## AI Tools
 - [MetaVision Text-to-CNC](https://github.com/adminmetavision-rgb/text-to-cnc-agent) - AI agent: text prompt → 3D model → G-code in 60s. MCP/A2A compatible, x402 micropayments.
+- [itwalks](https://github.com/abdumutalipabay0/itwalks) - Skill for coding agents: text prompt → small walking robot, tested in a MuJoCo simulation before you print it → STL parts and the program for its board. MIT; the simulation runs on your own computer, nobody has built one yet.
