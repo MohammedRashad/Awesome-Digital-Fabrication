@@ -92,11 +92,14 @@ WIP
 - [Helocator](https://helocator.com) - Free browser-based 3D printing tools (STL and G-code viewers, lithophane maker, STL to STEP and STEP to STL converters); files are processed locally and never uploaded.
 - [JuJuBit Miniature & Model Scale Calculator](https://jujubit.ai/pages/miniature-scale-calculator) - Free, no-login browser scale converter and visual height comparator for 3D printing miniatures and tabletop models (28mm–75mm and 1/72–1/6).
 - [STLCarve](https://stlcarve.com/repair-non-manifold-figurine/) - Free, browser-local STL mesh inspector for open edges, non-manifold joins, detached shells, and 2D PNG logo relief exports with zero file uploads.
+- [WithCalculator 3D Printing Calculators](https://withcalculator.com/3d-printing/print-cost-calculator/) - Free, no-signup browser calculators for 3D print cost (filament, electricity and printer wear), filament length and remaining spool, and miniature scales; formulas and reference datasets are open source (MIT) at https://github.com/MUHAMMAD-JI/studio-calculator-formulas.
 ### CNC Machining
 WIP
 ### Laser Cutting 
+- [CadToPage](https://cadtopage.com/cad-viewer/) - Free browser viewer for 2D DXF drawings; lists what it could not draw and exports a fitted A4 PDF. DWG support is partial, files are not uploaded.
 - [CleanDXF](https://cleandxf.com) - Browser-based PNG/JPG/SVG to DXF (R2000/R12) and G-code converter with duplicate-line removal; runs client-side.
 - [DepthCraft](https://depthcraft3d.com/) - 16 free, zero-upload browser utilities for laser cutting, 3D printing, and CNC relief preparation.
+- [Laser cut file checker](https://vectortrace.app/tools/laser-cut-file-checker) - Free browser tool that finds open ends, duplicate segments and partial overlaps in SVG and ASCII DXF files; runs client-side.
 
 # Hardware
 
@@ -170,3 +173,4 @@ This Project is signed under the creative commons license.
 
 ## AI Tools
 - [MetaVision Text-to-CNC](https://github.com/adminmetavision-rgb/text-to-cnc-agent) - AI agent: text prompt → 3D model → G-code in 60s. MCP/A2A compatible, x402 micropayments.
+- [itwalks](https://github.com/abdumutalipabay0/itwalks) - Skill for coding agents: text prompt → small walking robot, tested in a MuJoCo simulation before you print it → STL parts and the program for its board. MIT; the simulation runs on your own computer, nobody has built one yet.
