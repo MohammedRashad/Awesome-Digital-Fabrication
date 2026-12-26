@@ -100,6 +100,7 @@ WIP
 - [CleanDXF](https://cleandxf.com) - Browser-based PNG/JPG/SVG to DXF (R2000/R12) and G-code converter with duplicate-line removal; runs client-side.
 - [DepthCraft](https://depthcraft3d.com/) - 16 free, zero-upload browser utilities for laser cutting, 3D printing, and CNC relief preparation.
 - [Laser cut file checker](https://vectortrace.app/tools/laser-cut-file-checker) - Free browser tool that finds open ends, duplicate segments and partial overlaps in SVG and ASCII DXF files; runs client-side.
+- [Design Pattern Generator](https://www.mihaiserban.dev/design-pattern-generator/) - Free browser tool for designing perforated metal panels, with a warning when a cutout is narrower than the sheet is thick; exports DXF, SVG and PDF, runs client-side.
 
 # Hardware
 
