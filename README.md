@@ -98,6 +98,7 @@ WIP
 - [CadToPage](https://cadtopage.com/cad-viewer/) - Free browser viewer for 2D DXF drawings; lists what it could not draw and exports a fitted A4 PDF. DWG support is partial, files are not uploaded.
 - [CleanDXF](https://cleandxf.com) - Browser-based PNG/JPG/SVG to DXF (R2000/R12) and G-code converter with duplicate-line removal; runs client-side.
 - [DepthCraft](https://depthcraft3d.com/) - 16 free, zero-upload browser utilities for laser cutting, 3D printing, and CNC relief preparation.
+- [Laser cut file checker](https://vectortrace.app/tools/laser-cut-file-checker) - Free browser tool that finds open ends, duplicate segments and partial overlaps in SVG and ASCII DXF files; runs client-side.
 
 # Hardware
 
