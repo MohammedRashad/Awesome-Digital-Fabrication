@@ -101,6 +101,9 @@ WIP
 - [DepthCraft](https://depthcraft3d.com/) - 16 free, zero-upload browser utilities for laser cutting, 3D printing, and CNC relief preparation.
 - [Laser cut file checker](https://vectortrace.app/tools/laser-cut-file-checker) - Free browser tool that finds open ends, duplicate segments and partial overlaps in SVG and ASCII DXF files; runs client-side.
 
+### Machine Embroidery
+- [ImageToPES](https://imagetopes.com) - Browser-based PNG/JPG/SVG to machine embroidery digitizer (`.PES`, `.DST`, `.JEF`, `.EXP`, `.VP3`) with free 3D stitch preview and online `.PES`/`.DST` binary viewer.
+
 # Hardware
 
 ### 3D Printing 
