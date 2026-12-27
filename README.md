@@ -94,7 +94,7 @@ WIP
 - [STLCarve](https://stlcarve.com/repair-non-manifold-figurine/) - Free, browser-local STL mesh inspector for open edges, non-manifold joins, detached shells, and 2D PNG logo relief exports with zero file uploads.
 - [WithCalculator 3D Printing Calculators](https://withcalculator.com/3d-printing/print-cost-calculator/) - Free, no-signup browser calculators for 3D print cost (filament, electricity and printer wear), filament length and remaining spool, and miniature scales; formulas and reference datasets are open source (MIT) at https://github.com/MUHAMMAD-JI/studio-calculator-formulas.
 ### CNC Machining
-WIP
+- [CNC Bar Stock Calculator](https://lz020316.github.io/order-check/bar-stock.html) - Compare two order quantities to see how many whole bars to buy and what they cost. Uses one blank length, saw kerf and end loss per bar.
 ### Laser Cutting 
 - [CadToPage](https://cadtopage.com/cad-viewer/) - Free browser viewer for 2D DXF drawings; lists what it could not draw and exports a fitted A4 PDF. DWG support is partial, files are not uploaded.
 - [CleanDXF](https://cleandxf.com) - Browser-based PNG/JPG/SVG to DXF (R2000/R12) and G-code converter with duplicate-line removal; runs client-side.
