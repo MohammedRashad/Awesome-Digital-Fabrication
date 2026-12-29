@@ -100,6 +100,7 @@ WIP
 - [CleanDXF](https://cleandxf.com) - Browser-based PNG/JPG/SVG to DXF (R2000/R12) and G-code converter with duplicate-line removal; runs client-side.
 - [DepthCraft](https://depthcraft3d.com/) - 16 free, zero-upload browser utilities for laser cutting, 3D printing, and CNC relief preparation.
 - [Laser cut file checker](https://vectortrace.app/tools/laser-cut-file-checker) - Free browser tool that finds open ends, duplicate segments and partial overlaps in SVG and ASCII DXF files; runs client-side.
+- [SmartNestPro](https://github.com/ubden/smartnestpro) - Free, open-source (GPL-3.0) nesting for sheet metal, panels and fabric on Windows, macOS and Linux; reads DXF, SVG and vector PDF, nests parts inside holes and writes DXF and G-code. The [browser demo](https://ubden.github.io/smartnestpro/) runs client-side.
 
 # Hardware
 
