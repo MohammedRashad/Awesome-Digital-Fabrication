@@ -72,7 +72,7 @@ Please feel free to send me pull requests or email (mrashad74@gmail.com) to add 
 
 
 ### CNC Machining
-WIP
+- [MechWiki](https://mechwiki.com/en/calc) - Bilingual reference with 81 engineering calculators, a free online GB/T 4460 planar mechanism degree-of-freedom canvas, and a standard-part and equipment encyclopedia.
 ### Laser Cutting 
 WIP
 
