@@ -95,6 +95,7 @@ WIP
 - [WithCalculator 3D Printing Calculators](https://withcalculator.com/3d-printing/print-cost-calculator/) - Free, no-signup browser calculators for 3D print cost (filament, electricity and printer wear), filament length and remaining spool, and miniature scales; formulas and reference datasets are open source (MIT) at https://github.com/MUHAMMAD-JI/studio-calculator-formulas.
 ### CNC Machining
 WIP
+- [MetalShopMath](https://metalshopmath.com/) - Free browser calculators for tap drill sizes, speeds and feeds, and bolt circles.
 ### Laser Cutting 
 - [CadToPage](https://cadtopage.com/cad-viewer/) - Free browser viewer for 2D DXF drawings; lists what it could not draw and exports a fitted A4 PDF. DWG support is partial, files are not uploaded.
 - [CleanDXF](https://cleandxf.com) - Browser-based PNG/JPG/SVG to DXF (R2000/R12) and G-code converter with duplicate-line removal; runs client-side.
