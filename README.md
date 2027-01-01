@@ -93,6 +93,7 @@ WIP
 - [JuJuBit Miniature & Model Scale Calculator](https://jujubit.ai/pages/miniature-scale-calculator) - Free, no-login browser scale converter and visual height comparator for 3D printing miniatures and tabletop models (28mm–75mm and 1/72–1/6).
 - [STLCarve](https://stlcarve.com/repair-non-manifold-figurine/) - Free, browser-local STL mesh inspector for open edges, non-manifold joins, detached shells, and 2D PNG logo relief exports with zero file uploads.
 - [WithCalculator 3D Printing Calculators](https://withcalculator.com/3d-printing/print-cost-calculator/) - Free, no-signup browser calculators for 3D print cost (filament, electricity and printer wear), filament length and remaining spool, and miniature scales; formulas and reference datasets are open source (MIT) at https://github.com/MUHAMMAD-JI/studio-calculator-formulas.
+- [TolerLab Tolerance Test Print Generator](https://tolerlab.com/test-print-generator/) - Free browser tool that generates labelled STL test prints for holes, pins, fits, M2-M5 screw clearances, and heat-set inserts.
 ### CNC Machining
 WIP
 ### Laser Cutting 
